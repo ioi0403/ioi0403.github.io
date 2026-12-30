@@ -5,10 +5,10 @@ category: workingpapers
 permalink: /publication/2026-forward-guidance-quasi-hyperbolic
 status: R&R
 venue: "Revise and Resubmit, The Korean Economic Review (SSCI)"
-excerpt: 'This paper resolves the forward guidance puzzle by introducing quasi-hyperbolic discounting into a New Keynesian model.'
+excerpt: 'This paper introduces quasi-hyperbolic discounting into a New Keynesian model and shows that it significantly reduces the response of current inflation to distant forward guidance.'
 date: 2026-01-02
 ---
 
-**Status:** Joint with Daeha Cho (Hanyang University). Revise and Resubmit at The *Korean Economic Review* (SSCI).
+**Status:** Joint with Daeha Cho (Hanyang University). Revise and Resubmit, *The Korean Economic Review* (SSCI), Nov 2026.
 
-**Abstract:** Standard New Keynesian models predict that the effects of forward guidance on current economic activity grow with the horizon, which is a puzzling feature. We demonstrate that incorporating a quasi-hyperbolic discount factor in preferences significantly reduces the response of current inflation to forward guidance at all horizons. Quasi-hyperbolic discounting complements existing solutions introduced to dampen the response of output gaps, thereby further alleviating the \textit{forward guidance puzzle}. However, we also find that incorporating quasi-hyperbolic discounting does not alter the optimal duration of zero interest rates at the zero lower bound, as it reduces the depth of recessions.
+**Abstract:** Textbook New Keynesian models predict that a distant policy rate cut generates a larger current inflation response than a near-term cut, which is puzzling. We show that incorporating quasi-hyperbolic preferences significantly reduces the current inflation response to distant policy announcements. This is important because existing solutions under the rational expectations paradigm dampen the response of the output gap but leave the inflation puzzle largely unresolved. However, quasi-hyperbolic discounting barely alters the optimal duration of the zero lower bound, as a shortening channel—arising from milder recessions that reduce the need for forward guidance—offsets a lengthening channel, whereby the muted effectiveness of forward guidance increases the need for a longer policy commitment.

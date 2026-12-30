@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/2024-02-01-korea-allied-economic-associations
 venue: "Korea's Allied Economic Associations Annual Conference"
-date: 2024-02-01
+date: 2024-02-02
 location: "Republic of Korea"
 ---
 

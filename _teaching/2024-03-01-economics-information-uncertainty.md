@@ -8,4 +8,4 @@ date: 2024-03-01
 location: "Seoul, South Korea"
 ---
 
-Teaching Assistant to Prof. In-Koo Cho, Mar 2024 – Jul 2024.
+Teaching Assistant to Prof. In-Koo Cho, Spring 2024.

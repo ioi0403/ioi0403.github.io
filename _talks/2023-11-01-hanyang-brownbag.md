@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/2023-11-01-hanyang-brownbag
 venue: "Graduate Macroeconomics Brownbag Seminar, Hanyang University"
-date: 2023-11-01
+date: 2023-11-09
 location: "Seoul, Republic of Korea"
 ---
 

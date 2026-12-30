@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/2024-06-01-korean-econometric-society
 venue: "Summer Meeting of the Korean Econometric Society, Korea University"
-date: 2024-06-01
+date: 2024-06-22
 location: "Seoul, Republic of Korea"
 ---
 

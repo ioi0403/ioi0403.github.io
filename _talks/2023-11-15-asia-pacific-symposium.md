@@ -4,7 +4,7 @@ collection: talks
 type: "Talk"
 permalink: /talks/2023-11-15-asia-pacific-symposium
 venue: "Symposium on Economics and Finance in the Asia-Pacific (SEFA), Nanyang Technological University"
-date: 2023-11-15
+date: 2023-11-29
 location: "Online"
 ---
 

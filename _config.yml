@@ -157,7 +157,7 @@ social:
 analytics:
   provider               :  "google-analytics-4"
   google:
-    tracking_id          :  "GTM-MG9MMJ7F"
+    tracking_id          :  "G-0XQJXYFPVF"
 
 
 # Reading Files
